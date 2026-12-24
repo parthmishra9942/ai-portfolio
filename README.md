@@ -20,17 +20,17 @@ Both URLs open the exact same high-performance cinematic experience:
    - Dual-layer architecture: tries the backend rewrite proxy (`/api/portfolio/chat`) and features a sub-second client-side knowledge fallback for 100% uptime with zero cold-starts.
 
 2. **⚡ VectorDB HNSW Benchmark Simulator**
-   - Live interactive benchmark demonstrating a verified **38.2× speedup** and **<15ms query latency** over brute-force linear search.
+   - Interactive demo of HNSW vs brute-force search. My own benchmark of the ported open-source project: about 7x faster (6 ms vs 43 ms) at recall@10 of 1.00.
    - Visual comparison of multi-layer graph navigation vs exhaustive scans across 10,000+ vector spaces.
 
 3. **🎙️ VoiceCart On-Device NLU Simulator**
-   - Interactive speech recognition simulator showcasing **0ms cloud network latency** and deterministic client-side intent/entity parsing.
+   - Interactive demo of an offline voice shopping-list parser (rule-based, English and Hinglish).
 
-4. **🚀 Antigravity 4-Agent Autonomous Fleet Telemetry**
-   - Live WebSocket / telemetry inspector demonstrating the 4 decoupled agents: **Scout**, **Job Reader**, **CV Adapter**, and **Dispatcher** (140+ verified applications tracked).
+4. **🚀 Job-Hunt Pipeline Demo**
+   - Demo view of my job-hunt pipeline: rule filters, LLM screening, tailored resume and approval before sending.
 
 5. **⚡ 1-Minute Recruiter Reel & Dossier**
-   - Rapid-fire executive summary for engineering recruiters: verified 8.70 CGPA, Oracle Certified Agentic AI (`103546830AAI26OFA`), Harvard CS50 AI, and 250+ solved algorithmic problems.
+   - Rapid-fire executive summary for engineering recruiters: verified 8.70 CGPA, Oracle Certified Agentic AI (`103546830AAI26OFA`), Harvard CS50 AI, and 300+ solved algorithmic problems.
 
 6. **💻 Developer CLI Terminal (Press `\`\`\`)**
    - Embedded shell terminal with executable commands (`stack`, `bench`, `certs`, `projects`, `contact`, `resume`).

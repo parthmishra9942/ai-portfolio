@@ -92,10 +92,10 @@ export default function TerminalModal({ onClose }: { onClose: () => void }) {
         out = (
           <div className="space-y-1 text-xs font-mono text-mist">
             <p className="text-emerald-400 font-bold">[VECTORDB HNSW BENCHMARK REPORT]</p>
-            <p>• Speedup: <strong className="text-white">38.2× faster</strong> than brute-force linear scan</p>
-            <p>• Query Latency: <strong className="text-white">&lt;15ms</strong> retrieval on 10,000+ vector spaces</p>
-            <p>• Recall Accuracy: <strong className="text-white">98.7% @ K=10</strong></p>
-            <p>• Index Structure: Hierarchical Navigable Small World (HNSW) graph in pure Python</p>
+            <p>• Speedup: <strong className="text-white">about 7x</strong> faster than brute force (6 ms vs 43 ms per query)</p>
+            <p>• Test set: <strong className="text-white">2,000</strong> clustered 768-dim embeddings</p>
+            <p>• Recall: <strong className="text-white">1.00 @ K=10</strong></p>
+            <p>• Indexes: HNSW and KD-Tree (ported open-source project I benchmarked and studied)</p>
             <p>• Repo: https://github.com/parthmishra9942/vectordb-python</p>
           </div>
         );
@@ -108,7 +108,7 @@ export default function TerminalModal({ onClose }: { onClose: () => void }) {
             <p>1. Oracle Certified Foundations Associate – Agentic AI (ID: 103546830AAI26OFA)</p>
             <p>2. Harvard CS50: AI with Python (ID: 3e7e245a-5d02-4e80-ac1f-375fd52c3581)</p>
             <p>3. UMichigan: Applied Machine Learning in Python (Verify: G1Q6ZYPKPWP4)</p>
-            <p>4. LeetCode: 250+ Algorithmic Solved (leetcode.com/u/parth213g)</p>
+            <p>4. LeetCode: 300+ Algorithmic Solved (leetcode.com/u/parth213g)</p>
           </div>
         );
         break;

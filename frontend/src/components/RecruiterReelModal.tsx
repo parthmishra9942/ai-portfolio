@@ -78,7 +78,7 @@ export default function RecruiterReelModal({ onClose }: { onClose: () => void })
         <div className="mt-6 grid gap-3 sm:grid-cols-2">
           <div className="rounded-xl border border-white/10 bg-white/5 p-4">
             <span className="text-[10px] font-bold uppercase tracking-wider text-crimson-2">Academic & Problem Solving</span>
-            <p className="mt-1 font-display text-xl text-bone">8.70 CGPA • 250+ Solved</p>
+            <p className="mt-1 font-display text-xl text-bone">8.70 CGPA • 300+ Solved</p>
             <p className="mt-1 text-xs text-mist leading-relaxed">
               Top percentile B.Tech CSE (AI & ML) at VIT Bhopal. Algorithmic mastery across Graphs, DP, Trees, and Two Pointers on LeetCode & HackerRank.
             </p>
@@ -96,7 +96,7 @@ export default function RecruiterReelModal({ onClose }: { onClose: () => void })
             <span className="text-[10px] font-bold uppercase tracking-wider text-sky-400">First-Principles Systems</span>
             <p className="mt-1 font-display text-xl text-bone">VectorDB • VoiceCart • Fleet</p>
             <p className="mt-1 text-xs text-mist leading-relaxed">
-              Engineered sub-15ms HNSW vector database from scratch in Python, 0ms on-device deterministic NLU voice assistant, and 4-agent autonomous pipeline.
+              Benchmarked HNSW vector search (about 7x faster than brute force), built an offline voice shopping PWA, and an automated job-hunt pipeline in Python.
             </p>
           </div>
 
