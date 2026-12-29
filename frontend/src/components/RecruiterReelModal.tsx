@@ -78,9 +78,9 @@ export default function RecruiterReelModal({ onClose }: { onClose: () => void })
         <div className="mt-6 grid gap-3 sm:grid-cols-2">
           <div className="rounded-xl border border-white/10 bg-white/5 p-4">
             <span className="text-[10px] font-bold uppercase tracking-wider text-crimson-2">Academic & Problem Solving</span>
-            <p className="mt-1 font-display text-xl text-bone">8.70 CGPA • 300+ Solved</p>
+            <p className="mt-1 font-display text-xl text-bone">8.70 CGPA • 227 Solved</p>
             <p className="mt-1 text-xs text-mist leading-relaxed">
-              Top percentile B.Tech CSE (AI & ML) at VIT Bhopal. Algorithmic mastery across Graphs, DP, Trees, and Two Pointers on LeetCode & HackerRank.
+              B.Tech CSE (AI & ML) at VIT Bhopal. 227 problems solved on LeetCode with a 124-day streak, pattern by pattern.
             </p>
           </div>
 
@@ -93,18 +93,18 @@ export default function RecruiterReelModal({ onClose }: { onClose: () => void })
           </div>
 
           <div className="rounded-xl border border-white/10 bg-white/5 p-4">
-            <span className="text-[10px] font-bold uppercase tracking-wider text-sky-400">First-Principles Systems</span>
-            <p className="mt-1 font-display text-xl text-bone">VectorDB • VoiceCart • Fleet</p>
+            <span className="text-[10px] font-bold uppercase tracking-wider text-sky-400">Projects</span>
+            <p className="mt-1 font-display text-xl text-bone">VectorDB • VoiceCart • Job-Hunt Pipeline</p>
             <p className="mt-1 text-xs text-mist leading-relaxed">
-              Benchmarked HNSW vector search (about 7x faster than brute force), built an offline voice shopping PWA, and an automated job-hunt pipeline in Python.
+              A Python vector database (HNSW recall 0.57 to 1.0 on synthetic data, 27 tests), an on-device voice shopping assistant, and an agentic job-hunt pipeline built with Claude Code.
             </p>
           </div>
 
           <div className="rounded-xl border border-white/10 bg-white/5 p-4">
             <span className="text-[10px] font-bold uppercase tracking-wider text-[#d9b46a]">Logistics & Fit</span>
-            <p className="mt-1 font-display text-xl text-bone">Immediate Availability</p>
+            <p className="mt-1 font-display text-xl text-bone">Open to Roles</p>
             <p className="mt-1 text-xs text-mist leading-relaxed">
-              Available immediately for Internships & 2027 Full-Time SDE / AI-ML engineering roles. Open to relocation (Bengaluru, Remote, Global).
+              Looking for internships and 2027 SDE / AI-ML engineering roles. Based in Bhopal, open to remote, hybrid and on-site.
             </p>
           </div>
         </div>
@@ -113,7 +113,7 @@ export default function RecruiterReelModal({ onClose }: { onClose: () => void })
         <div className="mt-5 rounded-xl border border-white/10 bg-ink-2/90 p-4">
           <p className="text-[11px] font-bold uppercase tracking-wider text-smoke mb-2">Technical Matrix</p>
           <div className="flex flex-wrap gap-1.5 text-xs">
-            {['Python (FastAPI, PyTorch, NumPy)', 'TypeScript / React', 'Vector Search (HNSW)', 'Agentic AI Systems', 'PostgreSQL / Supabase', 'Docker & Linux', 'WebSockets & REST'].map((s) => (
+            {['Python (FastAPI, PyTorch, NumPy)', 'TypeScript / React', 'Vector Search (HNSW)', 'Agentic AI Systems', 'PostgreSQL','Docker & Linux', 'WebSockets & REST'].map((s) => (
               <span key={s} className="rounded-full border border-white/10 bg-white/5 px-2.5 py-1 text-bone/90">
                 {s}
               </span>
@@ -139,7 +139,7 @@ export default function RecruiterReelModal({ onClose }: { onClose: () => void })
               ✉ Schedule Quick Chat
             </a>
             <a
-              href="https://linkedin.com/in/parth-mishra-4b7578242"
+              href="https://linkedin.com/in/parth-mishra-cse"
               target="_blank"
               rel="noreferrer"
               className="flex items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-4 py-3 text-sm font-semibold text-bone hover:border-white/40 transition-colors"

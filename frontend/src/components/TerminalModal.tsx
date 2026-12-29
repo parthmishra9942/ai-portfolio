@@ -83,7 +83,7 @@ export default function TerminalModal({ onClose }: { onClose: () => void }) {
             <p>• AI / ML: Agentic AI (Oracle Certified), Vector Search (HNSW), RAG, PyTorch, Ollama</p>
             <p>• Backend: FastAPI, Node.js, REST APIs, WebSockets, Uvicorn, JWT Auth</p>
             <p>• Frontend: React, Vite, Tailwind CSS, IndexedDB, Progressive Web Apps</p>
-            <p>• Systems & DevOps: Docker, Linux CLI, PostgreSQL, Supabase, Git/GitHub</p>
+            <p>• Systems & DevOps: Docker, Linux CLI, PostgreSQL, Git/GitHub</p>
           </div>
         );
         break;
@@ -92,10 +92,10 @@ export default function TerminalModal({ onClose }: { onClose: () => void }) {
         out = (
           <div className="space-y-1 text-xs font-mono text-mist">
             <p className="text-emerald-400 font-bold">[VECTORDB HNSW BENCHMARK REPORT]</p>
-            <p>• Speedup: <strong className="text-white">about 7x</strong> faster than brute force (6 ms vs 43 ms per query)</p>
-            <p>• Test set: <strong className="text-white">2,000</strong> clustered 768-dim embeddings</p>
-            <p>• Recall: <strong className="text-white">1.00 @ K=10</strong></p>
-            <p>• Indexes: HNSW and KD-Tree (ported open-source project I benchmarked and studied)</p>
+            <p>• Recall: <strong className="text-white">0.57 to 1.0</strong> for HNSW after tuning (20,000 clustered 16-dim synthetic vectors)</p>
+            <p>• Indexes compared: <strong className="text-white">HNSW, KD-Tree, brute force</strong></p>
+            <p>• Tests: <strong className="text-white">27</strong></p>
+            <p>• Origin: ported from a C++ tutorial to Python, with a Flask API and Ollama embeddings</p>
             <p>• Repo: https://github.com/parthmishra9942/vectordb-python</p>
           </div>
         );
@@ -108,7 +108,7 @@ export default function TerminalModal({ onClose }: { onClose: () => void }) {
             <p>1. Oracle Certified Foundations Associate – Agentic AI (ID: 103546830AAI26OFA)</p>
             <p>2. Harvard CS50: AI with Python (ID: 3e7e245a-5d02-4e80-ac1f-375fd52c3581)</p>
             <p>3. UMichigan: Applied Machine Learning in Python (Verify: G1Q6ZYPKPWP4)</p>
-            <p>4. LeetCode: 300+ Algorithmic Solved (leetcode.com/u/parth213g)</p>
+            <p>4. LeetCode: 227 solved, 124-day streak (leetcode.com/u/parth213g)</p>
           </div>
         );
         break;
@@ -120,7 +120,7 @@ export default function TerminalModal({ onClose }: { onClose: () => void }) {
             <p>• VectorDB (HNSW): https://github.com/parthmishra9942/vectordb-python</p>
             <p>• VoiceCart: https://github.com/parthmishra9942/voicecart</p>
             <p>• AIMealTracker: https://github.com/parthmishra9942/Ai-Meal-Tracker</p>
-            <p>• Autonomous Fleet: https://github.com/parthmishra9942/my-job-search</p>
+            <p>• Job-Hunt Pipeline: https://github.com/parthmishra9942/my-job-search</p>
           </div>
         );
         break;
@@ -132,9 +132,9 @@ export default function TerminalModal({ onClose }: { onClose: () => void }) {
             <p>• Email: parthmishra9942@gmail.com</p>
             <p>• Live Portfolio: https://parthh.runs-on.dev</p>
             <p>• Vercel Mirror: https://ai-portfolio-beige-xi.vercel.app</p>
-            <p>• LinkedIn: https://linkedin.com/in/parth-mishra-4b7578242</p>
+            <p>• LinkedIn: https://linkedin.com/in/parth-mishra-cse</p>
             <p>• GitHub: https://github.com/parthmishra9942</p>
-            <p>• Location: VIT Bhopal University / Bengaluru / Open to Relocation</p>
+            <p>• Location: Bhopal, India (open to remote, hybrid and on-site)</p>
           </div>
         );
         break;

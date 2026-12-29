@@ -6,44 +6,42 @@ const AGENTS = [
     id: 'scout',
     name: 'Scout Agent',
     role: 'Multi-Stream Discovery',
-    badge: 'JINA READER',
-    detail: 'Zero-auth scraping across Remotive, Arbeitnow, Jobicy, and Internshala with SHA-256 anti-duplicate hashing.',
+    badge: 'SEARCH',
+    detail: 'Searches job boards and removes duplicate postings.',
     status: 'ACTIVE',
   },
   {
     id: 'reader',
     name: 'Job Reader',
     role: 'DOM Parser & Matcher',
-    badge: 'AST EXTRACTOR',
-    detail: 'Parses nuanced tech requirements, filters ghost jobs, and calculates ATS compatibility score against Parth’s profile.',
+    badge: 'FIT CHECK',
+    detail: 'Reads each posting and checks the fit against my profile.',
     status: 'ANALYZING',
   },
   {
     id: 'adapter',
     name: 'CV Adapter',
     role: 'Dual-Resume Router',
-    badge: 'SMART ROUTING',
-    detail: 'Dynamically routes between Full-Stack Systems CV vs AI/ML Specialist CV based on role vectors.',
+    badge: 'RESUME',
+    detail: 'Picks between my Full-Stack and AI Engineer master resumes for the role.',
     status: 'ROUTING',
   },
   {
     id: 'dispatcher',
     name: 'Dispatcher',
-    role: 'Telemetry & Outreach',
-    badge: 'WEBSOCKET ENGINE',
-    detail: 'Dispatches cold emails via Apollo leads, updates FastAPI WebSocket telemetry in <70ms, 100% account safe.',
+    role: 'Drafts & Approval',
+    badge: 'APPROVAL',
+    detail: 'Drafts applications and outreach. Nothing is sent or submitted without my approval.',
     status: 'STREAMING',
   },
 ];
 
 export default function FleetTelemetry() {
   const [activeStep, setActiveStep] = useState(0);
-  const [pulseCount, setPulseCount] = useState(137);
 
   useEffect(() => {
     const interval = setInterval(() => {
       setActiveStep((prev) => (prev + 1) % AGENTS.length);
-      setPulseCount((c) => c + (Math.random() > 0.7 ? 1 : 0));
     }, 2400);
     return () => clearInterval(interval);
   }, []);
@@ -53,11 +51,11 @@ export default function FleetTelemetry() {
       <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/10 pb-4">
         <div>
           <div className="flex items-center gap-2">
-            <span className="font-display text-xl tracking-wide text-bone">AUTONOMOUS 4-AGENT FLEET</span>
-            <span className="rounded bg-emerald-500/20 px-2 py-0.5 text-[10px] font-bold text-emerald-400">LIVE TELEMETRY</span>
+            <span className="font-display text-xl tracking-wide text-bone">JOB-HUNT PIPELINE</span>
+            <span className="rounded bg-emerald-500/20 px-2 py-0.5 text-[10px] font-bold text-emerald-400">ILLUSTRATIVE DEMO</span>
           </div>
           <p className="mt-1 text-xs text-mist">
-            High-throughput decoupled architecture for autonomous engineering placement & outreach
+            Illustration of the pipeline stages I built with Claude Code. The animation and counter are not live data.
           </p>
         </div>
         <a
@@ -113,9 +111,7 @@ export default function FleetTelemetry() {
           <span className="text-bone">Active Stage: {AGENTS[activeStep].name}</span>
         </div>
         <div className="flex items-center gap-4 text-mist">
-          <span>Processed: <strong className="text-bone">{pulseCount} apps</strong></span>
-          <span>WebSocket Sync: <strong className="text-emerald-400">&lt;70ms</strong></span>
-          <span>Safety: <strong className="text-bone">100% Zero-Ban</strong></span>
+          <span>Human approval: <strong className="text-bone">required before any send</strong></span>
         </div>
       </div>
     </div>

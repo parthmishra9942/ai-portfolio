@@ -31,11 +31,11 @@ export default function VectorDbBenchmark() {
       <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/10 pb-4">
         <div>
           <div className="flex items-center gap-2">
-            <span className="font-display text-xl tracking-wide text-bone">LIVE VECTOR BENCHMARK SIMULATOR</span>
-            <span className="rounded bg-crimson-2/20 px-2 py-0.5 text-[10px] font-bold text-crimson-2">HNSW VS BRUTE FORCE</span>
+            <span className="font-display text-xl tracking-wide text-bone">VECTOR SEARCH ANIMATION</span>
+            <span className="rounded bg-crimson-2/20 px-2 py-0.5 text-[10px] font-bold text-crimson-2">ILLUSTRATION</span>
           </div>
           <p className="mt-1 text-xs text-mist">
-            Simulate high-dimensional search latency and algorithmic graph speedup in real time
+            Illustrative animation of HNSW vs brute force. The timings come from a formula, not from my measurements. The real tests are in the repo.
           </p>
         </div>
         <a
