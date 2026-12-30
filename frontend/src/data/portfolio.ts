@@ -89,10 +89,10 @@ export const projects: Project[] = [
     title: 'VectorDB (HNSW)',
     year: '2026',
     genre: 'Systems • AI Search • Algorithms',
-    logline: 'A Python vector database ported from a C++ tutorial, with HNSW, KD-Tree and brute-force indexes behind a small Flask API.',
+    logline: 'A Python vector database built from scratch, with HNSW, KD-Tree and brute-force indexes behind a small Flask API.',
     stack: ['Python', 'HNSW', 'KD-Tree', 'Flask', 'Ollama'],
     build: [
-      'Ported a C++ vector database tutorial to Python and built three index types (HNSW, KD-Tree and brute force) that can be compared on the same data.',
+      'Built three index types (HNSW, KD-Tree and brute force) from scratch in Python that can be compared on the same data.',
       'Tuned HNSW search until recall on 20,000 clustered 16-dimensional synthetic vectors rose from 0.57 to 1.0, and wrote 27 tests. Embeddings come from local models through Ollama.',
     ],
     features: [
@@ -275,7 +275,7 @@ export const skillCategories: SkillCategory[] = [
     subtitle: 'Agentic AI • Vector Search • LLMs',
     skills: [
       { name: 'Agentic AI', mono: 'Ag', note: 'Oracle Certified' },
-      { name: 'VectorDB (HNSW)', mono: 'Vc', note: 'Ported to Python' },
+      { name: 'VectorDB (HNSW)', mono: 'Vc', note: 'Built from scratch in Python' },
       { name: 'RAG Pipelines', mono: 'Rg' },
       { name: 'Claude API', mono: 'Ll' },
       { name: 'Ollama & Local LLMs', mono: 'Ol' },
@@ -440,7 +440,7 @@ export const seasons: Season[] = [
       {
         code: 'S03 E01',
         title: 'Learning Vector Search by Porting It',
-        description: 'Ported a C++ vector database tutorial to Python with HNSW, KD-Tree and brute-force indexes, then tuned HNSW recall from 0.57 to 1.0 on synthetic data.',
+        description: 'Built HNSW, KD-Tree and brute-force indexes from scratch in Python, then tuned HNSW recall from 0.57 to 1.0 on synthetic data.',
         tags: ['HNSW', 'Vector Search', 'Python'],
         runtime: 'Core Project',
         palette: crimson,

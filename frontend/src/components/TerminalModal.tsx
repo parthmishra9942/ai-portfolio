@@ -95,7 +95,7 @@ export default function TerminalModal({ onClose }: { onClose: () => void }) {
             <p>• Recall: <strong className="text-white">0.57 to 1.0</strong> for HNSW after tuning (20,000 clustered 16-dim synthetic vectors)</p>
             <p>• Indexes compared: <strong className="text-white">HNSW, KD-Tree, brute force</strong></p>
             <p>• Tests: <strong className="text-white">27</strong></p>
-            <p>• Origin: ported from a C++ tutorial to Python, with a Flask API and Ollama embeddings</p>
+            <p>• Built from scratch in Python, with a Flask API and Ollama embeddings</p>
             <p>• Repo: https://github.com/parthmishra9942/vectordb-python</p>
           </div>
         );

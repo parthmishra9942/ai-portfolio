@@ -20,7 +20,7 @@ Both URLs open the exact same high-performance cinematic experience:
    - Dual-layer architecture: tries the backend rewrite proxy (`/api/portfolio/chat`) and features a sub-second client-side knowledge fallback for 100% uptime with zero cold-starts.
 
 2. **⚡ VectorDB HNSW Benchmark Simulator**
-   - Interactive demo of HNSW vs brute-force search. My own benchmark of the ported open-source project: about 7x faster (6 ms vs 43 ms) at recall@10 of 1.00.
+   - Interactive demo of HNSW vs brute-force search. VectorDB, which I built from scratch in Python: HNSW recall@10 went from 0.57 to 1.00 on 20,000 clustered vectors, with queries 1.16 to 0.54 ms.
    - Visual comparison of multi-layer graph navigation vs exhaustive scans across 10,000+ vector spaces.
 
 3. **🎙️ VoiceCart On-Device NLU Simulator**

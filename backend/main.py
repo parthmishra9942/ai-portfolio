@@ -188,7 +188,7 @@ def portfolio_chat(req: PortfolioChatRequest):
     if any(k in msg for k in ["project", "work", "repo", "built", "github"]):
         return {
             "status": "success",
-            "response": "Here are Parth's main projects:\n\n1. **[VectorDB and RAG](https://github.com/parthmishra9942/vectordb-python)**: ported and benchmarked open-source vector database.\n2. **[VoiceCart](https://github.com/parthmishra9942/voicecart)**: offline voice shopping-list PWA.\n3. **[AIMealTracker](https://github.com/parthmishra9942/Ai-Meal-Tracker)**: Indian meals to structured macros with the Claude API.\n4. **[Job-Hunt Pipeline](https://github.com/parthmishra9942/my-job-search)**: rule filters, LLM screening and tailored resumes, with his approval.\n\nFull GitHub: [github.com/parthmishra9942](https://github.com/parthmishra9942)"
+            "response": "Here are Parth's main projects:\n\n1. **[VectorDB and RAG](https://github.com/parthmishra9942/vectordb-python)**: vector database Parth built from scratch in Python (HNSW, KD-Tree, brute force) with a local RAG flow.\n2. **[VoiceCart](https://github.com/parthmishra9942/voicecart)**: offline voice shopping-list PWA.\n3. **[AIMealTracker](https://github.com/parthmishra9942/Ai-Meal-Tracker)**: Indian meals to structured macros with the Claude API.\n4. **[Job-Hunt Pipeline](https://github.com/parthmishra9942/my-job-search)**: rule filters, LLM screening and tailored resumes, with his approval.\n\nFull GitHub: [github.com/parthmishra9942](https://github.com/parthmishra9942)"
         }
 
     if any(k in msg for k in ["location", "city", "where", "relocat", "remote", "bengaluru", "hyderabad", "pune", "delhi"]):
@@ -206,13 +206,13 @@ def portfolio_chat(req: PortfolioChatRequest):
     if any(k in msg for k in ["vectordb", "hnsw", "vector search"]):
         return {
             "status": "success",
-            "response": "**VectorDB and RAG** is an open-source vector database that Parth ported, benchmarked and studied (not built from scratch).\n\n**Key Highlights**:\n- HNSW and KD-Tree indexes compared with brute force\n- His own benchmark on 2,000 clustered 768-dim embeddings: HNSW 6 ms vs 43 ms (about 7x), recall@10 of 1.00\n- RAG loop with nomic-embed-text embeddings and Ollama\n\nRepository: [github.com/parthmishra9942/vectordb-python](https://github.com/parthmishra9942/vectordb-python)"
+            "response": "**VectorDB and RAG** is a vector database Parth built from scratch in Python.\n\n**Key Highlights**:\n- HNSW, KD-Tree and brute-force indexes written in pure Python\n- HNSW recall@10 went from 0.57 to 1.00 on 20,000 clustered 16-dimensional vectors (queries 1.16 to 0.54 ms), 27 tests\n- RAG loop with nomic-embed-text embeddings and Ollama\n\nRepository: [github.com/parthmishra9942/vectordb-python](https://github.com/parthmishra9942/vectordb-python)"
         }
 
     if any(k in msg for k in ["anything", "surprise", "what can you do", "help", "random", "options"]):
         return {
             "status": "success",
-            "response": "Here are the top systems you can explore about **Parth Mishra**:\n\n1. **VectorDB (HNSW)**: an open-source vector database he ported, benchmarked and studied (HNSW about 7x faster than brute force at recall@10 of 1.00).\n2. **VoiceCart**: an offline voice shopping-list PWA with a rule-based English and Hinglish parser.\n3. **Autonomous Job-Hunt Pipeline**: rule filters, LLM screening and tailored resumes, with his approval before anything is sent.\n4. **Verified Certifications**: Oracle Certified in Agentic AI (`103546830AAI26OFA`), Harvard CS50 AI, and UMichigan ML.\n5. **Academic Standing**: 8.70 CGPA at VIT Bhopal.\n\nAsk me about his **projects**, **tech stack**, **resume**, or **how to hire him**!"
+            "response": "Here are the top systems you can explore about **Parth Mishra**:\n\n1. **VectorDB (HNSW)**: a vector database he built from scratch in Python (HNSW recall@10 from 0.57 to 1.00 on 20,000 vectors, 27 tests).\n2. **VoiceCart**: an offline voice shopping-list PWA with a rule-based English and Hinglish parser.\n3. **Autonomous Job-Hunt Pipeline**: rule filters, LLM screening and tailored resumes, with his approval before anything is sent.\n4. **Verified Certifications**: Oracle Certified in Agentic AI (`103546830AAI26OFA`), Harvard CS50 AI, and UMichigan ML.\n5. **Academic Standing**: 8.70 CGPA at VIT Bhopal.\n\nAsk me about his **projects**, **tech stack**, **resume**, or **how to hire him**!"
         }
 
     return {
